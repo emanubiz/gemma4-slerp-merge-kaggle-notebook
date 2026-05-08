@@ -5,7 +5,7 @@ Kaggle notebook to merge two Gemma 4 E4B fine-tunes using SLERP interpolation.
 ## What this does
 
 Merges two Gemma 4 E4B models using [mergekit](https://github.com/arcee-ai/mergekit):
-- [Jackrong/Gemopus-4-E4B-it](https://huggingface.co/Jackrong/Gemopus-4-E4B-it) (weight 0.6) — Italian human preference alignment fine-tune
+- [Jackrong/Gemopus-4-E4B-it](https://huggingface.co/Jackrong/Gemopus-4-E4B-it) (weight 0.6) —Instruction tuned preference alignment fine-tune
 - [Jiunsong/supergemma4-e4b-abliterated](https://huggingface.co/Jiunsong/supergemma4-e4b-abliterated) (weight 0.4) — abliterated variant
 
 Output: [emanubiz/super-gemopus-4-e4b-abl-chimera](https://huggingface.co/emanubiz/super-gemopus-4-e4b-abl-chimera)
